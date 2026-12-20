@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+  <defs>
+    <linearGradient id="wash-wall" x2="0" y2="1"><stop stop-color="#e3e8e2"/><stop offset="1" stop-color="#ced8d1"/></linearGradient>
+    <linearGradient id="washer-body" x2="0" y2="1"><stop stop-color="#f0f1eb"/><stop offset="1" stop-color="#cbd2cb"/></linearGradient>
+    <linearGradient id="wash-floor" x2="0" y2="1"><stop stop-color="#b1b8ac"/><stop offset="1" stop-color="#8e998d"/></linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="#d7e0da"/>
+  <path d="M0 0h900v405H0z" fill="url(#wash-wall)"/>
+  <path d="M0 405h900v195H0z" fill="url(#wash-floor)"/>
+  <path d="M0 405h900" stroke="#aeb8ae" stroke-width="9"/>
+  <path d="M0 143h900M0 278h900M150 0v405M330 0v405M510 0v405M690 0v405M870 0v405" fill="none" stroke="#c5d0c8" stroke-width="4"/>
+  <rect x="244" y="109" width="365" height="424" rx="24" fill="url(#washer-body)" stroke="#a4afa7" stroke-width="9"/>
+  <path d="M262 127h329v80H262z" fill="#d6ddd7"/>
+  <circle cx="301" cy="167" r="13" fill="#819189"/>
+  <circle cx="348" cy="167" r="13" fill="#b4c0b8"/>
+  <rect x="393" y="153" width="119" height="27" rx="7" fill="#a7b3ac"/>
+  <circle cx="426" cy="360" r="128" fill="#aab7b0" stroke="#84948b" stroke-width="14"/>
+  <circle cx="426" cy="360" r="98" fill="#60786f"/>
+  <ellipse cx="426" cy="360" rx="68" ry="79" fill="#96aba2"/>
+  <path d="M372 367c24-41 80-49 112-18 17 16 20 38 8 59-43 12-89-1-120-41z" fill="#c3d0c9" opacity=".72"/>
+  <path d="M426 488v45M310 536h232" stroke="#a1ada5" stroke-width="8"/>
+  <path d="M613 196c45 6 61 22 64 51v27" fill="none" stroke="#899990" stroke-width="8" stroke-linecap="round"/>
+  <rect x="689" y="393" width="115" height="91" rx="12" fill="#8d9b91"/>
+  <ellipse cx="746" cy="393" rx="57" ry="18" fill="#bac5bb"/>
+  <path d="M711 384c14-26 27-29 37-8 14-24 30-21 43 8" fill="#d7ded6"/>
+  <path d="M725 469v27M775 469v27" stroke="#68786d" stroke-width="7"/>
+</svg>
